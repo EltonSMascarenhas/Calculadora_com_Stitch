@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Brutalist Tactile 3D Buttons */
+.calc-btn-base {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  user-select: none;
+  transition: all 0.05s ease-in-out;
+  border-width: 4px;
+  border-style: solid;
+  border-top-color: rgba(255, 255, 255, 0.35);
+  border-left-color: rgba(255, 255, 255, 0.35);
+  border-bottom-color: rgba(0, 0, 0, 0.65);
+  border-right-color: rgba(0, 0, 0, 0.65);
+  background-clip: padding-box;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.calc-btn-base:hover {
+  filter: brightness(1.15);
+}
+
+.calc-btn-base:active {
+  border-top-color: rgba(0, 0, 0, 0.7);
+  border-left-color: rgba(0, 0, 0, 0.7);
+  border-bottom-color: rgba(255, 255, 255, 0.25);
+  border-right-color: rgba(255, 255, 255, 0.25);
+  transform: translate(2px, 2px);
+}
+
+/* Button Variants */
+.calc-btn-num {
+  background-color: #39393b;
+  color: #e4e2e4;
+  font-size: 1.35rem;
+}
+
+.calc-btn-op {
+  background-color: #4b8eff;
+  color: #001a41;
+  font-size: 1.5rem;
+}
+
+.calc-btn-func {
+  background-color: #474747;
+  color: #e4e2e4;
+  font-size: 1.25rem;
+}
+
+.calc-btn-func-accent {
+  background-color: #ce7f00;
+  color: #ffffff;
+  font-size: 1.25rem;
+}
+
+/* Recessed LCD display shadow */
+.display-shadow {
+  box-shadow: inset 4px 4px 10px rgba(0,0,0,0.9), inset -2px -2px 6px rgba(255,255,255,0.08);
+}
+
+/* CRT Scanline effect */
+.crt-scanlines {
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.35) 50%),
+              linear-gradient(90deg, rgba(255, 0, 0, 0.04), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.04));
+  background-size: 100% 4px, 3px 100%;
+}
+
